@@ -1,0 +1,462 @@
+﻿child_node_id,child_name,suggested_parent_node_id,suggested_parent_name,dx_px,dy_px,confidence,status
+N002,АЛИМАРДОН,N001,ОМОНКЕЛДИ,0,600,0.95,candidate_needs_human_check
+N003,РАСУЛБЕРДИ,N002,АЛИМАРДОН,0,598,0.95,candidate_needs_human_check
+N005,Ma'lumot yo'q (N005),N004,АМИРҚУЛ,1460,76,0.75,candidate_needs_human_check
+N007,Нормурод,N004,АМИРҚУЛ,518,276,0.75,candidate_needs_human_check
+N008,Шомурод,N004,АМИРҚУЛ,74,276,0.95,candidate_needs_human_check
+N009,САЛИМ,N008,Шомурод,1440,374,0.75,candidate_needs_human_check
+N011,ТАНИҚУЛ,N008,Шомурод,0,374,0.95,candidate_needs_human_check
+N012,Ҳомид,N006,Элмурод,0,642,0.95,candidate_needs_human_check
+N013,Латиф,N011,ТАНИҚУЛ,440,268,0.75,candidate_needs_human_check
+N014,Абдураҳмон,N011,ТАНИҚУЛ,2,268,0.95,candidate_needs_human_check
+N015,РАҲМОНБЕРДИ,N010,ЯЗДОНҚУЛ,0,666,0.95,candidate_needs_human_check
+N016,Абдумалик,N013,Латиф,128,328,0.95,candidate_needs_human_check
+N017,МАҲМАТҚУЛ,N014,Абдураҳмон,2,330,0.95,candidate_needs_human_check
+N018,ҚОДИР,N017,МАҲМАТҚУЛ,1440,646,0.75,candidate_needs_human_check
+N019,Хурсанбой,N016,Абдумалик,24,650,0.95,candidate_needs_human_check
+N020,АЗИЗ,N017,МАҲМАТҚУЛ,0,648,0.95,candidate_needs_human_check
+N021,Эргаш,N019,Хурсанбой,344,328,0.75,candidate_needs_human_check
+N022,киз киз аш,N019,Хурсанбой,0,326,0.95,candidate_needs_human_check
+N023,МУЛЛА ҚУРБОН,N020,АЗИЗ,0,328,0.95,candidate_needs_human_check
+N026,ити ини иш,N024,АЗИЗҚУЛ,2,298,0.95,candidate_needs_human_check
+N027,МУРТАЗО,N025,РАҲМОНҚУЛ,2,300,0.95,candidate_needs_human_check
+N028,ВАҲОБҚУЛ,N024,АЗИЗҚУЛ,2500,498,0.75,candidate_needs_human_check
+N029,Яздонқул,N024,АЗИЗҚУЛ,714,574,0.95,candidate_needs_human_check
+N030,Сувонқул,N024,АЗИЗҚУЛ,710,574,0.95,candidate_needs_human_check
+N031,Омон,N025,РАҲМОНҚУЛ,710,574,0.95,candidate_needs_human_check
+N032,Келдиёр,N025,РАҲМОНҚУЛ,714,574,0.95,candidate_needs_human_check
+N035,Ma'lumot yo'q (N035),N033,Ma'lumot yo'q (N033),80,408,0.95,candidate_needs_human_check
+N041,Мунаввар,N031,Омон,508,918,0.45,candidate_needs_human_check
+N044,Ma'lumot yo'q (N044),N028,ВАҲОБҚУЛ,168,1038,0.85,candidate_needs_human_check
+N047,Ma'lumot yo'q (N047),N096,Ёқуб,458,64,0.75,candidate_needs_human_check
+N050,Ma'lumot yo'q (N050),N051,Ma'lumot yo'q (N051),500,178,0.75,candidate_needs_human_check
+N051,Ma'lumot yo'q (N051),N036,Тўрақулов,4,296,0.95,candidate_needs_human_check
+N052,Ma'lumot yo'q (N052),N051,Ma'lumot yo'q (N051),486,114,0.75,candidate_needs_human_check
+N053,Ma'lumot yo'q (N053),N034,ги,524,174,0.75,candidate_needs_human_check
+N054,Ma'lumot yo'q (N054),N043,Ma'lumot yo'q (N043),520,290,0.75,candidate_needs_human_check
+N056,Ma'lumot yo'q (N056),N041,Мунаввар,520,552,0.75,candidate_needs_human_check
+N059,Ma'lumot yo'q (N059),N038,Ma'lumot yo'q (N038),524,300,0.75,candidate_needs_human_check
+N060,Ma'lumot yo'q (N060),N038,Ma'lumot yo'q (N038),0,300,0.95,candidate_needs_human_check
+N061,Ma'lumot yo'q (N061),N038,Ma'lumot yo'q (N038),524,300,0.75,candidate_needs_human_check
+N063,Ma'lumot yo'q (N063),N037,Ma'lumot yo'q (N037),0,262,0.95,candidate_needs_human_check
+N064,Ma'lumot yo'q (N064),N037,Ma'lumot yo'q (N037),498,262,0.75,candidate_needs_human_check
+N069,Ma'lumot yo'q (N069),N042,Ma'lumot yo'q (N042),524,298,0.75,candidate_needs_human_check
+N070,Ma'lumot yo'q (N070),N042,Ma'lumot yo'q (N042),0,298,0.95,candidate_needs_human_check
+N071,Ma'lumot yo'q (N071),N042,Ma'lumot yo'q (N042),508,298,0.75,candidate_needs_human_check
+N072,Ma'lumot yo'q (N072),N071,Ma'lumot yo'q (N071),506,88,0.75,candidate_needs_human_check
+N073,Ma'lumot yo'q (N073),N039,Рафоат,100,340,0.95,candidate_needs_human_check
+N074,Ma'lumot yo'q (N074),N043,Ma'lumot yo'q (N043),0,298,0.95,candidate_needs_human_check
+N075,Ma'lumot yo'q (N075),N029,Яздонқул,228,1248,0.6,candidate_needs_human_check
+N076,Ma'lumot yo'q (N076),N028,ВАҲОБҚУЛ,1114,1324,0.6,candidate_needs_human_check
+N077,Ma'lumot yo'q (N077),N044,Ma'lumot yo'q (N044),780,520,0.6,candidate_needs_human_check
+N078,Ваҳоб,N045,Шарофат,190,300,0.75,candidate_needs_human_check
+N079,Ўктам,N045,Шарофат,200,300,0.75,candidate_needs_human_check
+N080,Ma'lumot yo'q (N080),N151,Рамиз,38,66,0.95,candidate_needs_human_check
+N081,Ma'lumot yo'q (N081),N076,Ma'lumot yo'q (N076),0,212,0.95,candidate_needs_human_check
+N082,Ma'lumot yo'q (N082),N051,Ma'lumot yo'q (N051),428,172,0.75,candidate_needs_human_check
+N083,Ma'lumot yo'q (N083),N052,Ma'lumot yo'q (N052),414,58,0.75,candidate_needs_human_check
+N084,Хайрулла,N078,Ваҳоб,36,184,0.95,candidate_needs_human_check
+N085,Зайниддин,N079,Ўктам,50,184,0.95,candidate_needs_human_check
+N086,Ma'lumot yo'q (N086),N075,Ma'lumot yo'q (N075),460,224,0.75,candidate_needs_human_check
+N087,Ma'lumot yo'q (N087),N075,Ma'lumot yo'q (N075),462,254,0.75,candidate_needs_human_check
+N089,Ma'lumot yo'q (N089),N090,Ma'lumot yo'q (N090),498,84,0.75,candidate_needs_human_check
+N090,Ma'lumot yo'q (N090),N118,Ma'lumot yo'q (N118),478,90,0.75,candidate_needs_human_check
+N091,Жамшида Xam,N049,Ma'lumot yo'q (N049),474,244,0.75,candidate_needs_human_check
+N092,файбулла,N068,Ma'lumot yo'q (N068),60,182,0.95,candidate_needs_human_check
+N094,Алишер,N062,Ma'lumot yo'q (N062),78,186,0.95,candidate_needs_human_check
+N095,Санъат,N063,Ma'lumot yo'q (N063),76,186,0.95,candidate_needs_human_check
+N096,Ёқуб,N065,Ma'lumot yo'q (N065),76,186,0.95,candidate_needs_human_check
+N097,Умид,N053,Ma'lumot yo'q (N053),426,194,0.75,candidate_needs_human_check
+N098,Илҳом,N066,Ma'lumot yo'q (N066),60,186,0.95,candidate_needs_human_check
+N099,Тоштемир,N067,Ma'lumot yo'q (N067),76,186,0.95,candidate_needs_human_check
+N100,Салтанат,N069,Ma'lumot yo'q (N069),98,186,0.95,candidate_needs_human_check
+N101,Ma'lumot yo'q (N101),N073,Ma'lumot yo'q (N073),100,184,0.95,candidate_needs_human_check
+N102,Абдураҳмон,N058,Ma'lumot yo'q (N058),100,188,0.95,candidate_needs_human_check
+N103,Ҳабиб,N059,Ma'lumot yo'q (N059),100,188,0.95,candidate_needs_human_check
+N104,Оқила,N060,Ma'lumot yo'q (N060),100,188,0.95,candidate_needs_human_check
+N105,Асатилла,N066,Ma'lumot yo'q (N066),448,188,0.75,candidate_needs_human_check
+N106,Гулабза,N070,Ma'lumot yo'q (N070),100,188,0.95,candidate_needs_human_check
+N107,Дилмурод,N072,Ma'lumot yo'q (N072),98,100,0.95,candidate_needs_human_check
+N108,Мейлиқул,N074,Ma'lumot yo'q (N074),446,188,0.75,candidate_needs_human_check
+N109,Баҳриддин,N074,Ma'lumot yo'q (N074),60,188,0.95,candidate_needs_human_check
+N110,Нусрат,N054,Ma'lumot yo'q (N054),78,196,0.95,candidate_needs_human_check
+N111,Тўрақулова,N057,Ma'lumot yo'q (N057),484,246,0.75,candidate_needs_human_check
+N112,Равшан,N064,Ma'lumot yo'q (N064),100,194,0.95,candidate_needs_human_check
+N113,Ma'lumot yo'q (N113),N076,Ma'lumot yo'q (N076),474,246,0.75,candidate_needs_human_check
+N118,Ma'lumot yo'q (N118),N049,Ma'lumot yo'q (N049),2,256,0.95,candidate_needs_human_check
+N121,Ma'lumot yo'q (N121),N057,Ma'lumot yo'q (N057),476,248,0.75,candidate_needs_human_check
+N122,Ma'lumot yo'q (N122),N057,Ma'lumot yo'q (N057),2,290,0.95,candidate_needs_human_check
+N123,Ma'lumot yo'q (N123),N041,Мунаввар,72,562,0.95,candidate_needs_human_check
+N124,Аоворов,N050,Ma'lumot yo'q (N050),386,54,0.75,candidate_needs_human_check
+N125,умов,N054,Ma'lumot yo'q (N054),428,220,0.75,candidate_needs_human_check
+N126,Ma'lumot yo'q (N126),N075,Ma'lumot yo'q (N075),2,248,0.95,candidate_needs_human_check
+N128,Дилором,N044,Ma'lumot yo'q (N044),272,536,0.95,candidate_needs_human_check
+N129,Ma'lumot yo'q (N129),N077,Ma'lumot yo'q (N077),650,126,0.6,candidate_needs_human_check
+N130,Ma'lumot yo'q (N130),N050,Ma'lumot yo'q (N050),86,146,0.95,candidate_needs_human_check
+N131,Ma'lumot yo'q (N131),N083,Ma'lumot yo'q (N083),14,152,0.95,candidate_needs_human_check
+N132,Ma'lumot yo'q (N132),N052,Ma'lumot yo'q (N052),100,208,0.95,candidate_needs_human_check
+N133,Ma'lumot yo'q (N133),N101,Ma'lumot yo'q (N101),14,150,0.95,candidate_needs_human_check
+N134,Абдусами,N102,Абдураҳмон,0,150,0.95,candidate_needs_human_check
+N135,Сарвар,N103,Ҳабиб,0,150,0.95,candidate_needs_human_check
+N136,Инобат,N104,Оқила,0,150,0.95,candidate_needs_human_check
+N137,Искандар,N094,Алишер,20,152,0.95,candidate_needs_human_check
+N138,Гуландом,N063,Ma'lumot yo'q (N063),426,338,0.75,candidate_needs_human_check
+N139,Санжар,N095,Санъат,22,152,0.95,candidate_needs_human_check
+N140,Матлаб,N047,Ma'lumot yo'q (N047),436,88,0.75,candidate_needs_human_check
+N141,Эшқувват,N047,Ma'lumot yo'q (N047),100,88,0.95,candidate_needs_human_check
+N142,Элдор,N097,Умид,0,152,0.95,candidate_needs_human_check
+N143,Абдузоир,N105,Асатилла,24,150,0.95,candidate_needs_human_check
+N144,Фахриддин,N098,Илҳом,38,152,0.95,candidate_needs_human_check
+N145,Шоира,N048,Ma'lumot yo'q (N048),398,348,0.75,candidate_needs_human_check
+N146,Мансур,N099,Тоштемир,24,152,0.95,candidate_needs_human_check
+N147,Шукрулла,N092,файбулла,38,156,0.95,candidate_needs_human_check
+N148,Роҳат,N100,Салтанат,2,152,0.95,candidate_needs_human_check
+N149,Феруза,N106,Гулабза,0,150,0.95,candidate_needs_human_check
+N150,Муҳриддин,N107,Дилмурод,0,150,0.95,candidate_needs_human_check
+N151,Рамиз,N112,Равшан,0,148,0.95,candidate_needs_human_check
+N152,Малоҳат,N108,Мейлиқул,22,150,0.95,candidate_needs_human_check
+N153,Фарҳод,N109,Баҳриддин,38,150,0.95,candidate_needs_human_check
+N154,Улуғбек,N125,умов,326,126,0.75,candidate_needs_human_check
+N155,Замира,N084,Хайрулла,0,190,0.95,candidate_needs_human_check
+N156,Шоҳида,N085,Зайниддин,0,190,0.95,candidate_needs_human_check
+N157,Ma'lumot yo'q (N157),N115,Ma'lumot yo'q (N115),382,162,0.75,candidate_needs_human_check
+N158,Ma'lumot yo'q (N158),N123,Ma'lumot yo'q (N123),84,174,0.95,candidate_needs_human_check
+N159,Ma'lumot yo'q (N159),N114,Ma'lumot yo'q (N114),386,176,0.75,candidate_needs_human_check
+N160,ероров,N114,Ma'lumot yo'q (N114),76,176,0.95,candidate_needs_human_check
+N161,Ma'lumot yo'q (N161),N116,Ma'lumot yo'q (N116),86,176,0.95,candidate_needs_human_check
+N162,Ma'lumot yo'q (N162),N117,Ma'lumot yo'q (N117),88,176,0.95,candidate_needs_human_check
+N163,Ma'lumot yo'q (N163),N035,Ma'lumot yo'q (N035),382,720,0.6,candidate_needs_human_check
+N164,Жавоҳир,N090,Ma'lumot yo'q (N090),410,86,0.75,candidate_needs_human_check
+N165,Ma'lumot yo'q (N165),N090,Ma'lumot yo'q (N090),86,86,0.95,candidate_needs_human_check
+N166,Ma'lumot yo'q (N166),N118,Ma'lumot yo'q (N118),86,176,0.95,candidate_needs_human_check
+N167,Ma'lumot yo'q (N167),N119,Ma'lumot yo'q (N119),88,176,0.95,candidate_needs_human_check
+N168,Ma'lumot yo'q (N168),N121,Ma'lumot yo'q (N121),412,176,0.75,candidate_needs_human_check
+N169,Ma'lumot yo'q (N169),N122,Ma'lumot yo'q (N122),390,134,0.75,candidate_needs_human_check
+N170,Ma'lumot yo'q (N170),N122,Ma'lumot yo'q (N122),94,134,0.95,candidate_needs_human_check
+N171,Элбек,N126,Ma'lumot yo'q (N126),374,176,0.75,candidate_needs_human_check
+N172,Абру аамов,N087,Ma'lumot yo'q (N087),368,170,0.75,candidate_needs_human_check
+N173,Умид,N127,Ma'lumot yo'q (N127),372,168,0.75,candidate_needs_human_check
+N174,Ma'lumot yo'q (N174),N128,Дилором,100,174,0.95,candidate_needs_human_check
+N175,Ma'lumot yo'q (N175),N077,Ma'lumot yo'q (N077),98,190,0.95,candidate_needs_human_check
+N176,Кумуш,N129,Ma'lumot yo'q (N129),276,64,0.75,candidate_needs_human_check
+N177,Саодат,N129,Ma'lumot yo'q (N129),104,64,0.95,candidate_needs_human_check
+N178,Ma'lumot yo'q (N178),N127,Ma'lumot yo'q (N127),88,180,0.95,candidate_needs_human_check
+N179,нов,N081,Ma'lumot yo'q (N081),386,222,0.75,candidate_needs_human_check
+N180,Ma'lumot yo'q (N180),N113,Ma'lumot yo'q (N113),372,188,0.75,candidate_needs_human_check
+N181,Лобар,N113,Ma'lumot yo'q (N113),88,188,0.95,candidate_needs_human_check
+N182,Ma'lumot yo'q (N182),N130,Ma'lumot yo'q (N130),0,148,0.95,candidate_needs_human_check
+N183,Ma'lumot yo'q (N183),N132,Ma'lumot yo'q (N132),0,150,0.95,candidate_needs_human_check
+N184,Муҳтарам,N134,Абдусами,0,148,0.95,candidate_needs_human_check
+N185,Камолиддин,N135,Сарвар,0,148,0.95,candidate_needs_human_check
+N186,Рухсат,N136,Инобат,0,148,0.95,candidate_needs_human_check
+N187,Жамшида,N137,Искандар,2,148,0.95,candidate_needs_human_check
+N188,Мақсуда,N138,Гуландом,0,148,0.95,candidate_needs_human_check
+N189,Меҳрож,N139,Санжар,0,148,0.95,candidate_needs_human_check
+N190,Машраб,N140,Матлаб,2,148,0.95,candidate_needs_human_check
+N191,Адаш,N141,Эшқувват,2,148,0.95,candidate_needs_human_check
+N192,Шоҳиста,N142,Элдор,2,148,0.95,candidate_needs_human_check
+N193,Абдуазиз,N143,Абдузоир,0,148,0.95,candidate_needs_human_check
+N194,Ғулом,N144,Фахриддин,0,148,0.95,candidate_needs_human_check
+N195,Тўхтатош,N145,Шоира,2,148,0.95,candidate_needs_human_check
+N196,Гулшан,N146,Мансур,0,148,0.95,candidate_needs_human_check
+N197,Исматулла,N147,Шукрулла,4,148,0.95,candidate_needs_human_check
+N198,Сабоҳат,N148,Роҳат,0,148,0.95,candidate_needs_human_check
+N199,Комил,N149,Феруза,0,148,0.95,candidate_needs_human_check
+N200,Юлдуз,N150,Муҳриддин,0,148,0.95,candidate_needs_human_check
+N201,Ma'lumot yo'q (N201),N133,Ma'lumot yo'q (N133),12,150,0.95,candidate_needs_human_check
+N202,Мавжуда,N152,Малоҳат,20,150,0.95,candidate_needs_human_check
+N203,Тоҳир,N153,Фарҳод,20,150,0.95,candidate_needs_human_check
+N204,Нилуфар,N154,Улуғбек,16,150,0.95,candidate_needs_human_check
+N205,Матлуба,N155,Замира,0,184,0.95,candidate_needs_human_check
+N206,Марҳабо,N156,Шоҳида,0,190,0.95,candidate_needs_human_check
+N207,Ma'lumot yo'q (N207),N157,Ma'lumot yo'q (N157),0,152,0.95,candidate_needs_human_check
+N208,Ma'lumot yo'q (N208),N158,Ma'lumot yo'q (N158),16,150,0.95,candidate_needs_human_check
+N209,Ma'lumot yo'q (N209),N159,Ma'lumot yo'q (N159),12,150,0.95,candidate_needs_human_check
+N210,Аброров,N160,ероров,0,150,0.95,candidate_needs_human_check
+N211,Ma'lumot yo'q (N211),N161,Ma'lumot yo'q (N161),18,150,0.95,candidate_needs_human_check
+N212,Ma'lumot yo'q (N212),N162,Ma'lumot yo'q (N162),14,150,0.95,candidate_needs_human_check
+N213,Ma'lumot yo'q (N213),N163,Ma'lumot yo'q (N163),14,150,0.95,candidate_needs_human_check
+N214,Ma'lumot yo'q (N214),N165,Ma'lumot yo'q (N165),0,150,0.95,candidate_needs_human_check
+N215,Ma'lumot yo'q (N215),N166,Ma'lumot yo'q (N166),18,150,0.95,candidate_needs_human_check
+N216,Ma'lumot yo'q (N216),N167,Ma'lumot yo'q (N167),0,150,0.95,candidate_needs_human_check
+N217,Ma'lumot yo'q (N217),N168,Ma'lumot yo'q (N168),2,150,0.95,candidate_needs_human_check
+N218,Ma'lumot yo'q (N218),N169,Ma'lumot yo'q (N169),14,150,0.95,candidate_needs_human_check
+N219,Ma'lumot yo'q (N219),N170,Ma'lumot yo'q (N170),20,150,0.95,candidate_needs_human_check
+N220,Сайёра,N171,Элбек,10,152,0.95,candidate_needs_human_check
+N221,Ma'lumot yo'q (N221),N172,Абру аамов,6,150,0.95,candidate_needs_human_check
+N222,Ma'lumot yo'q (N222),N174,Ma'lumot yo'q (N174),6,150,0.95,candidate_needs_human_check
+N223,Ma'lumot yo'q (N223),N175,Ma'lumot yo'q (N175),4,150,0.95,candidate_needs_human_check
+N224,Комила,N176,Кумуш,2,150,0.95,candidate_needs_human_check
+N225,Ҳожиакбар,N177,Саодат,2,150,0.95,candidate_needs_human_check
+N226,нова,N179,нов,4,150,0.95,candidate_needs_human_check
+N227,ива,N180,Ma'lumot yo'q (N180),14,150,0.95,candidate_needs_human_check
+N228,Баҳром,N181,Лобар,20,150,0.95,candidate_needs_human_check
+N229,Ma'lumot yo'q (N229),N201,Ma'lumot yo'q (N201),2,150,0.95,candidate_needs_human_check
+N230,Шодиёр,N186,Рухсат,0,150,0.95,candidate_needs_human_check
+N231,Висола,N187,Жамшида,0,150,0.95,candidate_needs_human_check
+N232,Маҳфуза,N188,Мақсуда,0,152,0.95,candidate_needs_human_check
+N233,Марат,N189,Меҳрож,0,152,0.95,candidate_needs_human_check
+N234,Элдор,N190,Машраб,0,150,0.95,candidate_needs_human_check
+N235,Учқун,N191,Адаш,2,150,0.95,candidate_needs_human_check
+N236,Дилфуза,N192,Шоҳиста,2,150,0.95,candidate_needs_human_check
+N237,Абдулазиз,N193,Абдуазиз,2,150,0.95,candidate_needs_human_check
+N238,Райҳон,N194,Ғулом,0,150,0.95,candidate_needs_human_check
+N239,Қобил,N196,Гулшан,0,150,0.95,candidate_needs_human_check
+N240,Гулсара,N197,Исматулла,4,150,0.95,candidate_needs_human_check
+N241,Зувайда,N198,Сабоҳат,0,150,0.95,candidate_needs_human_check
+N242,Анвар,N199,Комил,0,150,0.95,candidate_needs_human_check
+N243,Матлуба,N200,Юлдуз,0,150,0.95,candidate_needs_human_check
+N244,Шоира,N203,Тоҳир,22,148,0.95,candidate_needs_human_check
+N245,Мавсума,N202,Мавжуда,20,150,0.95,candidate_needs_human_check
+N246,Ma'lumot yo'q (N246),N207,Ma'lumot yo'q (N207),2,148,0.95,candidate_needs_human_check
+N247,ров,N210,Аброров,12,148,0.95,candidate_needs_human_check
+N248,Ma'lumot yo'q (N248),N217,Ma'lumot yo'q (N217),0,148,0.95,candidate_needs_human_check
+N249,Ma'lumot yo'q (N249),N208,Ma'lumot yo'q (N208),18,150,0.95,candidate_needs_human_check
+N250,Ma'lumot yo'q (N250),N211,Ma'lumot yo'q (N211),18,150,0.95,candidate_needs_human_check
+N251,Ma'lumot yo'q (N251),N212,Ma'lumot yo'q (N212),14,150,0.95,candidate_needs_human_check
+N252,Ma'lumot yo'q (N252),N213,Ma'lumot yo'q (N213),14,150,0.95,candidate_needs_human_check
+N253,Жасур,N164,Жавоҳир,0,300,0.95,candidate_needs_human_check
+N254,Ma'lumot yo'q (N254),N219,Ma'lumot yo'q (N219),18,150,0.95,candidate_needs_human_check
+N255,Майсара,N205,Матлуба,0,184,0.95,candidate_needs_human_check
+N256,Дилшод,N220,Сайёра,12,148,0.95,candidate_needs_human_check
+N257,ва,N221,Ma'lumot yo'q (N221),14,150,0.95,candidate_needs_human_check
+N258,Абдуолииова,N226,нова,18,150,0.95,candidate_needs_human_check
+N259,Абдуҳолимов,N227,ива,14,150,0.95,candidate_needs_human_check
+N260,Бобур,N228,Баҳром,18,150,0.95,candidate_needs_human_check
+N261,Ma'lumot yo'q (N261),N229,Ma'lumot yo'q (N229),4,148,0.95,candidate_needs_human_check
+N262,Дониёр,N230,Шодиёр,18,150,0.95,candidate_needs_human_check
+N263,Зилола,N231,Висола,28,150,0.95,candidate_needs_human_check
+N264,Гулшода,N232,Маҳфуза,16,148,0.95,candidate_needs_human_check
+N265,Олим,N234,Элдор,0,150,0.95,candidate_needs_human_check
+N266,Умора,N235,Учқун,10,150,0.95,candidate_needs_human_check
+N267,Дилдора,N236,Дилфуза,18,150,0.95,candidate_needs_human_check
+N268,Шарофат,N237,Абдулазиз,16,150,0.95,candidate_needs_human_check
+N269,Ромила,N238,Райҳон,20,150,0.95,candidate_needs_human_check
+N270,Гулжаҳон,N239,Қобил,18,150,0.95,candidate_needs_human_check
+N271,Ўғилой,N241,Зувайда,38,150,0.95,candidate_needs_human_check
+N272,Моҳидил,N242,Анвар,14,150,0.95,candidate_needs_human_check
+N273,Чўлпоной,N233,Марат,0,152,0.95,candidate_needs_human_check
+N274,Озода,N080,Ma'lumot yo'q (N080),38,382,0.95,candidate_needs_human_check
+N275,Комила,N245,Мавсума,2,150,0.95,candidate_needs_human_check
+N276,Моҳира,N244,Шоира,20,152,0.95,candidate_needs_human_check
+N277,Юлдуз,N264,Гулшода,16,148,0.95,candidate_needs_human_check
+N278,Матлуба,N265,Олим,0,148,0.95,candidate_needs_human_check
+N279,Улдон,N267,Дилдора,18,150,0.95,candidate_needs_human_check
+N280,Шоҳида,N268,Шарофат,16,148,0.95,candidate_needs_human_check
+N281,Латофат,N262,Дониёр,18,150,0.95,candidate_needs_human_check
+N282,Гулҳаё,N270,Гулжаҳон,18,150,0.95,candidate_needs_human_check
+N283,Адолат,N271,Ўғилой,38,150,0.95,candidate_needs_human_check
+N284,Гулсанам,N272,Моҳидил,14,150,0.95,candidate_needs_human_check
+N285,Марғуба,N275,Комила,0,148,0.95,candidate_needs_human_check
+N286,Зилола,N276,Моҳира,0,148,0.95,candidate_needs_human_check
+N287,Ma'lumot yo'q (N287),N246,Ma'lumot yo'q (N246),412,332,0.75,candidate_needs_human_check
+N288,Ma'lumot yo'q (N288),N215,Ma'lumot yo'q (N215),162,492,0.95,candidate_needs_human_check
+N289,Ma'lumot yo'q (N289),N224,Комила,82,474,0.95,candidate_needs_human_check
+N290,Ma'lumot yo'q (N290),N226,нова,530,476,0.75,candidate_needs_human_check
+N291,Вазира,N279,Улдон,18,150,0.95,candidate_needs_human_check
+N292,Нигора,N280,Шоҳида,16,152,0.95,candidate_needs_human_check
+N293,Гулноза,N282,Гулҳаё,18,150,0.95,candidate_needs_human_check
+N294,Зумрад,N283,Адолат,0,150,0.95,candidate_needs_human_check
+N295,Зулайҳо,N286,Зилола,18,152,0.95,candidate_needs_human_check
+N296,тўйи B,N289,Ma'lumot yo'q (N289),418,184,0.75,candidate_needs_human_check
+N297,Ma'lumot yo'q (N297),N320,Ma'lumot yo'q (N320),468,68,0.75,candidate_needs_human_check
+N298,Ma'lumot yo'q (N298),N247,ров,2,568,0.95,candidate_needs_human_check
+N299,Ma'lumot yo'q (N299),N321,Ma'lumot yo'q (N321),460,72,0.75,candidate_needs_human_check
+N300,Ma'lumot yo'q (N300),N255,Майсара,14,520,0.95,candidate_needs_human_check
+N301,Фотима,N288,Ma'lumot yo'q (N288),154,192,0.95,candidate_needs_human_check
+N302,Элбек 1,N287,Ma'lumot yo'q (N287),474,284,0.75,candidate_needs_human_check
+N303,Ma'lumot yo'q (N303),N288,Ma'lumot yo'q (N288),576,232,0.75,candidate_needs_human_check
+N304,Ma'lumot yo'q (N304),N253,Жасур,94,578,0.95,candidate_needs_human_check
+N305,Зоҳида,N292,Нигора,0,150,0.95,candidate_needs_human_check
+N306,Ma'lumot yo'q (N306),N295,Зулайҳо,22,148,0.95,candidate_needs_human_check
+N307,Ma'lumot yo'q (N307),N296,тўйи B,372,96,0.75,candidate_needs_human_check
+N308,Ma'lumot yo'q (N308),N296,тўйи B,418,54,0.75,candidate_needs_human_check
+N309,Ma'lumot yo'q (N309),N289,Ma'lumot yo'q (N289),474,238,0.75,candidate_needs_human_check
+N310,Ma'lumot yo'q (N310),N288,Ma'lumot yo'q (N288),150,200,0.95,candidate_needs_human_check
+N311,Ҳусан,N288,Ma'lumot yo'q (N288),458,200,0.75,candidate_needs_human_check
+N312,Ma'lumot yo'q (N312),N256,Дилшод,498,588,0.75,candidate_needs_human_check
+N313,Ma'lumot yo'q (N313),N316,Ma'lumot yo'q (N316),460,120,0.75,candidate_needs_human_check
+N314,Юлдуз 1,N251,Ma'lumot yo'q (N251),62,590,0.95,candidate_needs_human_check
+N315,Мункар,N252,Ma'lumot yo'q (N252),62,590,0.95,candidate_needs_human_check
+N316,Ma'lumot yo'q (N316),N287,Ma'lumot yo'q (N287),10,274,0.95,candidate_needs_human_check
+N317,Ma'lumot yo'q (N317),N312,Ma'lumot yo'q (N312),450,174,0.75,candidate_needs_human_check
+N318,Ma'lumot yo'q (N318),N257,ва,72,586,0.95,candidate_needs_human_check
+N319,Ma'lumot yo'q (N319),N290,Ma'lumot yo'q (N290),476,250,0.75,candidate_needs_human_check
+N320,Ma'lumot yo'q (N320),N290,Ma'lumot yo'q (N290),6,250,0.95,candidate_needs_human_check
+N321,Ma'lumot yo'q (N321),N260,Бобур,86,578,0.95,candidate_needs_human_check
+N322,Моҳигул,N305,Зоҳида,18,150,0.95,candidate_needs_human_check
+N323,Ma'lumot yo'q (N323),N313,Ma'lumot yo'q (N313),88,54,0.95,candidate_needs_human_check
+N324,Ma'lumot yo'q (N324),N302,Элбек 1,364,164,0.75,candidate_needs_human_check
+N325,Ma'lumot yo'q (N325),N302,Элбек 1,86,164,0.95,candidate_needs_human_check
+N326,Ma'lumot yo'q (N326),N314,Юлдуз 1,86,176,0.95,candidate_needs_human_check
+N327,Ma'lumot yo'q (N327),N304,Ma'lumot yo'q (N304),92,188,0.95,candidate_needs_human_check
+N328,Ma'lumot yo'q (N328),N307,Ma'lumot yo'q (N307),264,148,0.75,candidate_needs_human_check
+N329,Ma'lumot yo'q (N329),N307,Ma'lumot yo'q (N307),86,148,0.95,candidate_needs_human_check
+N330,тўйида,N308,Ma'lumot yo'q (N308),86,190,0.95,candidate_needs_human_check
+N331,Бахриддин,N309,Ma'lumot yo'q (N309),86,190,0.95,candidate_needs_human_check
+N332,Хурдамова,N321,Ma'lumot yo'q (N321),54,172,0.95,candidate_needs_human_check
+N333,сайдулласга,N312,Ma'lumot yo'q (N312),54,174,0.95,candidate_needs_human_check
+N334,обларлов,N318,Ma'lumot yo'q (N318),374,176,0.75,candidate_needs_human_check
+N335,Ma'lumot yo'q (N335),N319,Ma'lumot yo'q (N319),84,176,0.95,candidate_needs_human_check
+N336,Ma'lumot yo'q (N336),N297,Ma'lumot yo'q (N297),382,108,0.75,candidate_needs_human_check
+N337,Ma'lumot yo'q (N337),N299,Ma'lumot yo'q (N299),372,102,0.75,candidate_needs_human_check
+N338,Ma'lumot yo'q (N338),N299,Ma'lumot yo'q (N299),86,102,0.95,candidate_needs_human_check
+N339,мова,N330,тўйида,0,148,0.95,candidate_needs_human_check
+N340,Ma'lumot yo'q (N340),N323,Ma'lumot yo'q (N323),2,152,0.95,candidate_needs_human_check
+N341,Ma'lumot yo'q (N341),N324,Ma'lumot yo'q (N324),2,150,0.95,candidate_needs_human_check
+N342,Ma'lumot yo'q (N342),N326,Ma'lumot yo'q (N326),0,152,0.95,candidate_needs_human_check
+N343,рева,N333,сайдулласга,20,150,0.95,candidate_needs_human_check
+N344,облаёрсв,N334,обларлов,14,150,0.95,candidate_needs_human_check
+N345,Ma'lumot yo'q (N345),N335,Ma'lumot yo'q (N335),2,150,0.95,candidate_needs_human_check
+N346,ея,N336,Ma'lumot yo'q (N336),8,150,0.95,candidate_needs_human_check
+N347,Ma'lumot yo'q (N347),N337,Ma'lumot yo'q (N337),2,150,0.95,candidate_needs_human_check
+N348,ра мова,N338,Ma'lumot yo'q (N338),2,150,0.95,candidate_needs_human_check
+N349,рам,N332,Хурдамова,30,152,0.95,candidate_needs_human_check
+N350,Ma'lumot yo'q (N350),N340,Ma'lumot yo'q (N340),18,148,0.95,candidate_needs_human_check
+N351,Ma'lumot yo'q (N351),N341,Ma'lumot yo'q (N341),28,150,0.95,candidate_needs_human_check
+N352,Шонагарова,N345,Ma'lumot yo'q (N345),18,148,0.95,candidate_needs_human_check
+N353,днев,N343,рева,12,156,0.95,candidate_needs_human_check
+N354,Ma'lumot yo'q (N354),N344,облаёрсв,14,156,0.95,candidate_needs_human_check
+N355,Ma'lumot yo'q (N355),N342,Ma'lumot yo'q (N342),856,318,0.6,candidate_needs_human_check
+N356,Тўрақута,N303,Ma'lumot yo'q (N303),628,784,0.6,candidate_needs_human_check
+N357,Ma'lumot yo'q (N357),N355,Ma'lumot yo'q (N355),280,124,0.75,candidate_needs_human_check
+N358,Ma'lumot yo'q (N358),N342,Ma'lumot yo'q (N342),212,456,0.75,candidate_needs_human_check
+N359,Ma'lumot yo'q (N359),N355,Ma'lumot yo'q (N355),208,138,0.95,candidate_needs_human_check
+N360,ме,N352,Шонагарова,422,424,0.75,candidate_needs_human_check
+N361,Ma'lumot yo'q (N361),N339,мова,298,488,0.75,candidate_needs_human_check
+N362,Ma'lumot yo'q (N362),N359,Ma'lumot yo'q (N359),748,216,0.75,candidate_needs_human_check
+N363,Зебинисо,N359,Ma'lumot yo'q (N359),392,198,0.75,candidate_needs_human_check
+N364,Алимардон,N356,Тўрақута,306,212,0.75,candidate_needs_human_check
+N365,Ma'lumot yo'q (N365),N356,Тўрақута,80,252,0.95,candidate_needs_human_check
+N366,Ma'lumot yo'q (N366),N361,Ma'lumot yo'q (N361),476,222,0.75,candidate_needs_human_check
+N367,Ma'lumot yo'q (N367),N358,Ma'lumot yo'q (N358),448,268,0.75,candidate_needs_human_check
+N368,Ma'lumot yo'q (N368),N358,Ma'lumot yo'q (N358),0,246,0.95,candidate_needs_human_check
+N369,Тўра улов,N358,Ma'lumot yo'q (N358),364,222,0.75,candidate_needs_human_check
+N370,Ma'lumot yo'q (N370),N349,рам,216,730,0.6,candidate_needs_human_check
+N371,Ma'lumot yo'q (N371),N354,Ma'lumot yo'q (N354),38,556,0.95,candidate_needs_human_check
+N372,Ma'lumot yo'q (N372),N354,Ma'lumot yo'q (N354),416,556,0.75,candidate_needs_human_check
+N373,Ma'lumot yo'q (N373),N360,ме,456,140,0.75,candidate_needs_human_check
+N374,Йўлдошов,N328,Ma'lumot yo'q (N328),18,848,0.85,candidate_needs_human_check
+N375,мона,N361,Ma'lumot yo'q (N361),388,212,0.75,candidate_needs_human_check
+N376,умов,N331,Бахриддин,2,848,0.85,candidate_needs_human_check
+N377,Ma'lumot yo'q (N377),N361,Ma'lumot yo'q (N361),8,246,0.95,candidate_needs_human_check
+N378,Ma'lumot yo'q (N378),N360,ме,350,148,0.75,candidate_needs_human_check
+N379,Ma'lumot yo'q (N379),N348,ра мова,204,720,0.85,candidate_needs_human_check
+N380,Ma'lumot yo'q (N380),N367,Ma'lumot yo'q (N367),88,154,0.95,candidate_needs_human_check
+N381,Ma'lumot yo'q (N381),N365,Ma'lumot yo'q (N365),366,186,0.75,candidate_needs_human_check
+N382,ре,N371,Ma'lumot yo'q (N371),86,176,0.95,candidate_needs_human_check
+N383,Аброр,N372,Ma'lumot yo'q (N372),86,176,0.95,candidate_needs_human_check
+N384,Моркориев,N373,Ma'lumot yo'q (N373),98,176,0.95,candidate_needs_human_check
+N385,рух,N370,Ma'lumot yo'q (N370),88,158,0.95,candidate_needs_human_check
+N386,Эъзоза,N378,Ma'lumot yo'q (N378),68,176,0.95,candidate_needs_human_check
+N387,Фарангиз,N379,Ma'lumot yo'q (N379),92,176,0.95,candidate_needs_human_check
+N388,Ma'lumot yo'q (N388),N377,Ma'lumot yo'q (N377),386,178,0.75,candidate_needs_human_check
+N389,ов,N377,Ma'lumot yo'q (N377),94,184,0.95,candidate_needs_human_check
+N390,рю,N382,ре,0,148,0.95,candidate_needs_human_check
+N391,Аброров,N383,Аброр,0,148,0.95,candidate_needs_human_check
+N392,Ma'lumot yo'q (N392),N388,Ma'lumot yo'q (N388),14,156,0.95,candidate_needs_human_check
+N393,бирор,N389,ов,0,150,0.95,candidate_needs_human_check
+N394,Нозима,N386,Эъзоза,18,176,0.95,candidate_needs_human_check
+N395,Аоровова,N391,Аброров,20,160,0.95,candidate_needs_human_check
+N396,Ma'lumot yo'q (N396),N392,Ma'lumot yo'q (N392),20,156,0.95,candidate_needs_human_check
+N397,Ma'lumot yo'q (N397),N396,Ma'lumot yo'q (N396),686,746,0.6,candidate_needs_human_check
+N398,Ma'lumot yo'q (N398),N397,Ma'lumot yo'q (N397),76,288,0.95,candidate_needs_human_check
+N403,Ma'lumot yo'q (N403),N396,Ma'lumot yo'q (N396),660,1358,0.45,candidate_needs_human_check
+N405,Ma'lumot yo'q (N405),N399,Ma'lumot yo'q (N399),4,288,0.95,candidate_needs_human_check
+N410,Ma'lumot yo'q (N410),N399,Ma'lumot yo'q (N399),496,298,0.75,candidate_needs_human_check
+N411,Ma'lumot yo'q (N411),N399,Ma'lumot yo'q (N399),490,298,0.75,candidate_needs_human_check
+N412,Ma'lumot yo'q (N412),N410,Ma'lumot yo'q (N410),86,176,0.95,candidate_needs_human_check
+N413,Ma'lumot yo'q (N413),N411,Ma'lumot yo'q (N411),394,176,0.75,candidate_needs_human_check
+N414,Ma'lumot yo'q (N414),N411,Ma'lumot yo'q (N411),96,176,0.95,candidate_needs_human_check
+N415,Ma'lumot yo'q (N415),N404,Ma'lumot yo'q (N404),228,284,0.75,candidate_needs_human_check
+N416,Ma'lumot yo'q (N416),N400,Ma'lumot yo'q (N400),436,572,0.75,candidate_needs_human_check
+N418,Ma'lumot yo'q (N418),N403,Ma'lumot yo'q (N403),702,324,0.6,candidate_needs_human_check
+N419,Ma'lumot yo'q (N419),N402,Ma'lumot yo'q (N402),282,526,0.75,candidate_needs_human_check
+N421,Ma'lumot yo'q (N421),N403,Ma'lumot yo'q (N403),248,326,0.75,candidate_needs_human_check
+N422,Ma'lumot yo'q (N422),N398,Ma'lumot yo'q (N398),868,660,0.6,candidate_needs_human_check
+N423,Ma'lumot yo'q (N423),N424,Ma'lumot yo'q (N424),472,110,0.75,candidate_needs_human_check
+N424,Ma'lumot yo'q (N424),N406,Ma'lumot yo'q (N406),2,248,0.95,candidate_needs_human_check
+N425,Ma'lumot yo'q (N425),N406,Ma'lumot yo'q (N406),474,248,0.75,candidate_needs_human_check
+N426,Ma'lumot yo'q (N426),N398,Ma'lumot yo'q (N398),394,666,0.75,candidate_needs_human_check
+N427,Ma'lumot yo'q (N427),N435,Ma'lumot yo'q (N435),448,166,0.75,candidate_needs_human_check
+N428,Ma'lumot yo'q (N428),N416,Ma'lumot yo'q (N416),396,196,0.95,candidate_needs_human_check
+N429,Ma'lumot yo'q (N429),N398,Ma'lumot yo'q (N398),226,666,0.95,candidate_needs_human_check
+N430,Ma'lumot yo'q (N430),N397,Ma'lumot yo'q (N397),624,954,0.6,candidate_needs_human_check
+N431,Ma'lumot yo'q (N431),N403,Ma'lumot yo'q (N403),226,342,0.75,candidate_needs_human_check
+N432,Ma'lumot yo'q (N432),N435,Ma'lumot yo'q (N435),452,112,0.75,candidate_needs_human_check
+N433,Ma'lumot yo'q (N433),N402,Ma'lumot yo'q (N402),414,560,0.75,candidate_needs_human_check
+N434,Ma'lumot yo'q (N434),N400,Ma'lumot yo'q (N400),100,600,0.95,candidate_needs_human_check
+N435,Ma'lumot yo'q (N435),N401,Ma'lumot yo'q (N401),592,600,0.6,candidate_needs_human_check
+N436,Ma'lumot yo'q (N436),N402,Ma'lumot yo'q (N402),880,562,0.6,candidate_needs_human_check
+N438,Ma'lumot yo'q (N438),N404,Ma'lumot yo'q (N404),720,322,0.6,candidate_needs_human_check
+N439,Ma'lumot yo'q (N439),N404,Ma'lumot yo'q (N404),246,322,0.75,candidate_needs_human_check
+N440,Ma'lumot yo'q (N440),N404,Ma'lumot yo'q (N404),702,322,0.6,candidate_needs_human_check
+N441,Ma'lumot yo'q (N441),N412,Ma'lumot yo'q (N412),34,126,0.95,candidate_needs_human_check
+N442,Ma'lumot yo'q (N442),N413,Ma'lumot yo'q (N413),0,148,0.95,candidate_needs_human_check
+N443,Ma'lumot yo'q (N443),N414,Ma'lumot yo'q (N414),4,148,0.95,candidate_needs_human_check
+N444,Ma'lumot yo'q (N444),N434,Ma'lumot yo'q (N434),406,252,0.75,candidate_needs_human_check
+N445,Ma'lumot yo'q (N445),N424,Ma'lumot yo'q (N424),74,176,0.95,candidate_needs_human_check
+N446,Ma'lumot yo'q (N446),N432,Ma'lumot yo'q (N432),394,60,0.75,candidate_needs_human_check
+N447,Ma'lumot yo'q (N447),N416,Ma'lumot yo'q (N416),308,202,0.95,candidate_needs_human_check
+N448,Ma'lumot yo'q (N448),N432,Ma'lumot yo'q (N432),72,62,0.95,candidate_needs_human_check
+N449,Ma'lumot yo'q (N449),N436,Ma'lumot yo'q (N436),88,174,0.95,candidate_needs_human_check
+N450,Ma'lumot yo'q (N450),N433,Ma'lumot yo'q (N433),88,176,0.95,candidate_needs_human_check
+N451,Ma'lumot yo'q (N451),N441,Ma'lumot yo'q (N441),34,172,0.95,candidate_needs_human_check
+N452,Ma'lumot yo'q (N452),N442,Ma'lumot yo'q (N442),2,152,0.95,candidate_needs_human_check
+N453,Ma'lumot yo'q (N453),N423,Ma'lumot yo'q (N423),88,216,0.95,candidate_needs_human_check
+N454,Ma'lumot yo'q (N454),N445,Ma'lumot yo'q (N445),14,150,0.95,candidate_needs_human_check
+N455,Ma'lumot yo'q (N455),N447,Ma'lumot yo'q (N447),8,150,0.95,candidate_needs_human_check
+N456,Ma'lumot yo'q (N456),N444,Ma'lumot yo'q (N444),32,72,0.95,candidate_needs_human_check
+N457,Ma'lumot yo'q (N457),N427,Ma'lumot yo'q (N427),86,158,0.95,candidate_needs_human_check
+N458,Ma'lumot yo'q (N458),N446,Ma'lumot yo'q (N446),28,152,0.95,candidate_needs_human_check
+N459,Ma'lumot yo'q (N459),N448,Ma'lumot yo'q (N448),12,150,0.95,candidate_needs_human_check
+N460,Ma'lumot yo'q (N460),N449,Ma'lumot yo'q (N449),0,150,0.95,candidate_needs_human_check
+N461,Ma'lumot yo'q (N461),N450,Ma'lumot yo'q (N450),0,150,0.95,candidate_needs_human_check
+N462,Ma'lumot yo'q (N462),N452,Ma'lumot yo'q (N452),0,148,0.95,candidate_needs_human_check
+N463,Ma'lumot yo'q (N463),N455,Ma'lumot yo'q (N455),8,148,0.95,candidate_needs_human_check
+N464,Ma'lumot yo'q (N464),N456,Ma'lumot yo'q (N456),0,148,0.95,candidate_needs_human_check
+N465,Ma'lumot yo'q (N465),N457,Ma'lumot yo'q (N457),0,148,0.95,candidate_needs_human_check
+N466,Ma'lumot yo'q (N466),N462,Ma'lumot yo'q (N462),2,148,0.95,candidate_needs_human_check
+N467,Ma'lumot yo'q (N467),N429,Ma'lumot yo'q (N429),162,768,0.85,candidate_needs_human_check
+N468,Ma'lumot yo'q (N468),N459,Ma'lumot yo'q (N459),200,572,0.95,candidate_needs_human_check
+N469,Ma'lumot yo'q (N469),N440,Ma'lumot yo'q (N440),74,1008,0.85,candidate_needs_human_check
+N470,Ma'lumot yo'q (N470),N431,Ma'lumot yo'q (N431),462,1026,0.6,candidate_needs_human_check
+N471,Ma'lumot yo'q (N471),N468,Ma'lumot yo'q (N468),724,114,0.75,candidate_needs_human_check
+N472,Ma'lumot yo'q (N472),N467,Ma'lumot yo'q (N467),622,268,0.75,candidate_needs_human_check
+N473,Ma'lumot yo'q (N473),N468,Ma'lumot yo'q (N468),712,122,0.75,candidate_needs_human_check
+N474,Ma'lumot yo'q (N474),N461,Ma'lumot yo'q (N461),498,708,0.6,candidate_needs_human_check
+N475,Ma'lumot yo'q (N475),N465,Ma'lumot yo'q (N465),88,550,0.95,candidate_needs_human_check
+N476,Ma'lumot yo'q (N476),N453,Ma'lumot yo'q (N453),324,720,0.6,candidate_needs_human_check
+N477,Ma'lumot yo'q (N477),N454,Ma'lumot yo'q (N454),212,748,0.6,candidate_needs_human_check
+N478,Ma'lumot yo'q (N478),N467,Ma'lumot yo'q (N467),372,288,0.95,candidate_needs_human_check
+N479,Ma'lumot yo'q (N479),N475,Ma'lumot yo'q (N475),56,174,0.95,candidate_needs_human_check
+N480,Ma'lumot yo'q (N480),N471,Ma'lumot yo'q (N471),114,186,0.95,candidate_needs_human_check
+N481,Ma'lumot yo'q (N481),N468,Ma'lumot yo'q (N468),196,300,0.95,candidate_needs_human_check
+N482,Ma'lumot yo'q (N482),N473,Ma'lumot yo'q (N473),412,178,0.75,candidate_needs_human_check
+N483,Ma'lumot yo'q (N483),N474,Ma'lumot yo'q (N474),450,164,0.75,candidate_needs_human_check
+N484,Ma'lumot yo'q (N484),N477,Ma'lumot yo'q (N477),86,176,0.95,candidate_needs_human_check
+N485,Ma'lumot yo'q (N485),N479,Ma'lumot yo'q (N479),44,152,0.95,candidate_needs_human_check
+N486,Ma'lumot yo'q (N486),N480,Ma'lumot yo'q (N480),0,152,0.95,candidate_needs_human_check
+N487,Ma'lumot yo'q (N487),N481,Ma'lumot yo'q (N481),34,152,0.95,candidate_needs_human_check
+N488,Ma'lumot yo'q (N488),N482,Ma'lumot yo'q (N482),14,150,0.95,candidate_needs_human_check
+N489,Ma'lumot yo'q (N489),N483,Ma'lumot yo'q (N483),30,150,0.95,candidate_needs_human_check
+N490,Ma'lumot yo'q (N490),N485,Ma'lumot yo'q (N485),32,148,0.95,candidate_needs_human_check
+N491,Ma'lumot yo'q (N491),N486,Ma'lumot yo'q (N486),0,148,0.95,candidate_needs_human_check
+N492,Ma'lumot yo'q (N492),N487,Ma'lumot yo'q (N487),24,148,0.95,candidate_needs_human_check
+N493,Ma'lumot yo'q (N493),N488,Ma'lumot yo'q (N488),28,150,0.95,candidate_needs_human_check
+N494,Ma'lumot yo'q (N494),N489,Ma'lumot yo'q (N489),30,150,0.95,candidate_needs_human_check
+N495,Ma'lumot yo'q (N495),N478,Ma'lumot yo'q (N478),372,660,0.95,candidate_needs_human_check
+N500,Ma'lumot yo'q (N500),N495,Ma'lumot yo'q (N495),662,364,0.75,candidate_needs_human_check
+N501,Ma'lumot yo'q (N501),N499,Ma'lumot yo'q (N499),740,258,0.95,candidate_needs_human_check
+N502,Ma'lumot yo'q (N502),N497,Ma'lumot yo'q (N497),40,308,0.95,candidate_needs_human_check
+N503,Ma'lumot yo'q (N503),N500,Ma'lumot yo'q (N500),212,290,0.75,candidate_needs_human_check
+N504,Ma'lumot yo'q (N504),N495,Ma'lumot yo'q (N495),80,654,0.95,candidate_needs_human_check
+N505,Ma'lumot yo'q (N505),N470,Ma'lumot yo'q (N470),58,1344,0.85,candidate_needs_human_check
+N506,Ma'lumot yo'q (N506),N496,Ma'lumot yo'q (N496),686,294,0.6,candidate_needs_human_check
+N507,Ma'lumot yo'q (N507),N500,Ma'lumot yo'q (N500),266,292,0.75,candidate_needs_human_check
+N508,Ma'lumot yo'q (N508),N498,Ma'lumot yo'q (N498),148,350,0.95,candidate_needs_human_check
+N509,Ma'lumot yo'q (N509),N501,Ma'lumot yo'q (N501),952,54,0.75,candidate_needs_human_check
+N510,Ma'lumot yo'q (N510),N501,Ma'lumot yo'q (N501),1078,54,0.75,candidate_needs_human_check
+N511,Ma'lumot yo'q (N511),N495,Ma'lumot yo'q (N495),656,676,0.75,candidate_needs_human_check
+N512,Ma'lumot yo'q (N512),N470,Ma'lumot yo'q (N470),582,1366,0.6,candidate_needs_human_check
+N513,Ma'lumot yo'q (N513),N496,Ma'lumot yo'q (N496),162,316,0.95,candidate_needs_human_check
